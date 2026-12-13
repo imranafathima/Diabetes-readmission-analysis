@@ -4,7 +4,7 @@ Diabetes hospital readmission analysis using Excel, Power Query, PivotTables and
 
 Which diabetic hospital patients are most likely to return within 30 days? An Excel analysis of 99,343 real, de-identified hospital encounters using Power Query, the Data Model, PivotTables and slicers.
 
-![Dashboard overview](docs/dashboard_overview.png)
+![Dashboard overview](dashboard_overview.png)
 
 ## Results at a glance
 
@@ -38,7 +38,7 @@ After cleaning: **99,343 encounters from 69,990 patients**.
 
 The full list of cleaning steps is in the `Cleaning_Log` sheet of the workbook.
 
-![Power Query applied steps](docs/cleaning_steps.png)
+![Power Query applied steps](cleaning_steps.png)
 
 ## Key findings
 
@@ -62,9 +62,9 @@ Also noted: patients whose HbA1c was tested had a lower rate (9.9%) than those n
 
 The dashboard has five KPI cards, five charts, a heat map of readmission rate by age and prior inpatient visits, a top-5 high-risk segment table, and slicers for age group, admission type, discharge type, diagnosis group and gender. Clicking a slicer updates every number and chart. The example below is filtered to one discharge type.
 
-![Filtered dashboard](docs/dashboard_filtered.png)
+![Filtered dashboard](dashboard_filtered.png)
 
-![Heat map and top segments](docs/heatmap_closeup.png)
+![Heat map and top segments](heatmap_closeup.png)
 
 A one-page summary is in `docs/Diabetes_Readmission_One_Page_Summary.pdf`.
 
