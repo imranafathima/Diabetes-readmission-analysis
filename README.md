@@ -63,4 +63,5 @@ Clicking a slicer updates every number and chart. The example below is filtered 
 
 ## Author
 
-IMRANA FATHIMA A , linkedin.com/in/imranafathima
+IMRANA FATHIMA A 
+[Connect with me](https://www.linkedin.com/in/imranafathima/)
